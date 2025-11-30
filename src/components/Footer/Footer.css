@@ -1,0 +1,131 @@
+.custom-footer {
+  background: linear-gradient(120deg, #887e98 0%, #f357a8 100%);
+  color: #f3eaff;
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+
+
+
+.custom-footer.custom-footer.dark {
+  background: linear-gradient(120deg, #887e9822 0%, #d2264b 100%);
+  color: #ede5eb;
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+
+.custom-footer.dark a {
+  color: #e3d8d8;
+}
+
+.custom-footer.dark a:hover {
+  color: #efe9ef;
+}
+
+.footer-divider {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.custom-footer.dark .footer-divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.footer-title {
+  color: #f3eaff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.footer-desc {
+  color: #f2f0f5;
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-links li {
+  margin-bottom: 0.7rem;
+}
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+.footer-links a:hover {
+  color: #ffe082;
+  text-decoration: underline;
+}
+
+.footer-contact {
+  color: #f4f2f6;
+  font-size: 1rem;
+}
+.footer-contact a {
+  color: #ffe082;
+  text-decoration: none;
+}
+.footer-contact a:hover {
+  text-decoration: underline;
+}
+
+.footer-social {
+  display: flex;
+  gap: 0.7rem;
+}
+.footer-social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.2rem;
+  background: transparent;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+.footer-social-icon:hover {
+  background: #ffe082;
+  color: #7b2ff2;
+  border-color: #ffe082;
+  text-decoration: none;
+}
+
+.footer-divider {
+  border: none;
+  border-top: 1.5px solid #e0c3fc;
+  margin: 2rem 0 1rem 0;
+  opacity: 0.5;
+}
+
+.footer-copyright {
+  text-align: center;
+  color: #615f63;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 767px) {
+  .footer-title {
+    text-align: center;
+  }
+  .footer-desc, .footer-contact, .footer-links {
+    text-align: center;
+  }
+  .footer-social {
+    justify-content: center;
+  }
+} 

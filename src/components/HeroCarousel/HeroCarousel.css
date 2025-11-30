@@ -1,0 +1,118 @@
+@import 'https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css';
+
+.hero-carousel-section,
+.hero-slide {
+  min-height: 90vh;
+  background: #fff;
+}
+
+.hero-bg-full {
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  transition: background-image 0.4s;
+}
+
+.hero-content-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 70vh;
+  padding: 2rem 1rem 2rem 0;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #22223b;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  color: #6c757d;
+  margin-bottom: 2rem;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: #f357a8;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 20px;
+  padding: 0.35rem 1.2rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(243,87,168,0.12);
+}
+
+.btn-pink.hero-cta {
+  background: #f357a8;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0.75rem 2.5rem;
+  box-shadow: 0 4px 24px rgba(243,87,168,0.12);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.btn-pink.hero-cta:hover {
+  background: #d72660;
+  color: #fff;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 8px 32px rgba(243,87,168,0.18);
+}
+
+.swiper-button-next, .swiper-button-prev {
+  color: #f357a8;
+  background: #fff;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  box-shadow: 0 2px 8px rgba(243,87,168,0.10);
+  transition: background 0.2s, color 0.2s;
+}
+.swiper-button-next:hover, .swiper-button-prev:hover {
+  background: #f357a8;
+  color: #fff;
+}
+
+.swiper-button-next:after, .swiper-button-prev:after {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+@media (max-width: 991px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  .hero-bg-full {
+    background-size: cover;
+  }
+}
+
+@media (max-width: 575px) {
+  .hero-carousel-section, .hero-slide, .hero-bg-full {
+    min-height: 45vh;
+  }
+  .hero-title {
+    font-size: 1.1rem;
+  }
+  .hero-bg-full {
+    background-size: cover;
+  }
+  .hero-content-left {
+    padding: 1rem 0.5rem;
+  }
+} 

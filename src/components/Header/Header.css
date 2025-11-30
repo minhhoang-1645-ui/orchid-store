@@ -1,0 +1,49 @@
+.main-navbar {
+  transition: background 0.4s, box-shadow 0.4s;
+  z-index: 1050;
+}
+.main-navbar.transparent {
+  background: rgba(255,255,255,0.15);
+  box-shadow: none;
+  color: #22223b;
+}
+.main-navbar.transparent .nav-link,
+.main-navbar.transparent .navbar-brand {
+  color: #22223b !important;
+}
+.main-navbar.scrolled.light {
+  background: #fff;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  color: #22223b;
+}
+
+.main-navbar.scrolled.dark {
+  background: linear-gradient(120deg, #887e9822 0%, #d2264b 100%);
+  box-shadow: 0 2px 16px rgba(255, 255, 255, 0.05);
+  color: #f1f1f1;
+}
+
+.main-navbar.scrolled.light .nav-link,
+.main-navbar.scrolled.light .navbar-brand {
+  color: #22223b !important;
+}
+
+.main-navbar.scrolled.dark .nav-link,
+.main-navbar.scrolled.dark .navbar-brand {
+  color: #f1f1f1 !important;
+}
+
+.main-navbar .nav-link.active,
+.main-navbar .nav-link:focus,
+.main-navbar .nav-link:hover {
+  color: #f357a8 !important;
+  border-bottom: 2px solid #f357a8;
+  background: none;
+  transition: color 0.2s, border-bottom 0.2s;
+}
+
+.main-navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+

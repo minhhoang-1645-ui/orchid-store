@@ -1,0 +1,18 @@
+.home-wrapper.light {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Dark theme */
+
+
+/* Optional: chỉnh màu chữ trong welcome section */
+.welcome-section.dark h1,
+.welcome-section.dark p {
+  color: #eee;
+}
+
+.welcome-section.light h1,
+.welcome-section.light p {
+  color: #f0e9e9;
+}

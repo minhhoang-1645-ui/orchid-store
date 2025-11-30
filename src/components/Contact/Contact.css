@@ -1,0 +1,22 @@
+.contact-page.light {
+  background-color: #fff;
+  color: #222;
+}
+
+.contact-page.dark {
+  background: linear-gradient(to bottom, #e3dddd, #9d2727);
+  color: #eee;
+}
+
+.contact-page.dark .MuiInputBase-root,
+.contact-page.dark .MuiFormLabel-root {
+  color: #eee;
+}
+
+.contact-page.dark .MuiOutlinedInput-root {
+  border-color: #aaa;
+}
+
+.contact-page.dark .MuiOutlinedInput-notchedOutline {
+  border-color: #777;
+}
